@@ -11,4 +11,4 @@
         Import-Module -Name $ModuleName
         Get-DscResource -Name $ModuleName -Module $ModuleName
         ```
-        [[https://raw.githubusercontent.com/naps-sled-sas/aap_wiki/refs/heads/main/screenshots/dsc-1.png|alt=octocat]]
+        ![](https://raw.githubusercontent.com/naps-sled-sas/aap_wiki/refs/heads/main/screenshots/dsc-1.png)

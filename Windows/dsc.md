@@ -11,4 +11,4 @@
         Import-Module -Name $ModuleName
         Get-DscResource -Name $ModuleName -Module $ModuleName
         ```
-        </br>![Example](dsc-1.png)
+        </br>![Example](Windows/dsc-1.png)
